@@ -1,0 +1,25 @@
+# Gradle / build
+.gradle/
+build/
+**/build/
+local.properties
+*.iml
+
+# Android
+*.apk
+*.aab
+
+# Kotlin / JVM
+*.class
+out/
+
+# IDE
+.idea/
+*.iws
+.DS_Store
+
+# Runtime user data (never commit real SillyTavern data, chats or API keys)
+data/
+secrets.json
+config.yaml
+*.jsonl
